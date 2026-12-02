@@ -16,28 +16,21 @@ from pipecat.services.settings import TTSSettings
 
 
 class PhononTTSService(TTSService):
+    
     def __init__(
         self,
-        *,
-        model: str = "hf://gradium/phonon-40m-es",
+        model_uri: str = "hf://gradium/phonon-40m-es",
         lang: str = "es",
-        voice: Optional[str] = None,
         quant: str = "q8",
+        voice_index: int = 0,
+        sample_rate: int = 24000,
         **kwargs,
     ):
-        self._tts = ptts.TTS(model, lang=lang, quant=quant)
-        resolved_voice = voice or (self._tts.voices[0] if self._tts.voices else None)
-        self._voice = resolved_voice
-        self._target_sr = int(getattr(self._tts, "sample_rate", 24000))
-        super().__init__(
-            sample_rate=self._target_sr,
-            settings=TTSSettings(
-                model=model,
-                voice=resolved_voice,
-                language=lang,
-            ),
-            **kwargs,
-        )
+        super().__init__(sample_rate=sample_rate, **kwargs)
+        self._tts = ptts.TTS(model_uri, lang=lang, quant=quant)
+        self._voice = self._tts.voices[voice_index]
+        self._target_sr = sample_rate
+        
     def can_generate_metrics(self) -> bool:
         return True
 

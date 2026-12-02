@@ -3,3 +3,4 @@
 /dataset_management/neureye_data/*
 /detection/work/*
 /detection/runs
+/conversational/web/voice-assistant-web/frontend/node_modules

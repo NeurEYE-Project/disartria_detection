@@ -3,6 +3,8 @@ ptts
 numpy
 sounddevice
 python-dotenv
+fastapi
+uvicorn[standard]
 # pipecat-ai[mlx-whisper] (sólo para Macos)
 #portaudio19-dev (sólo para Linux)
 
