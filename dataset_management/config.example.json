@@ -1,0 +1,97 @@
+{
+  "output": "merged",
+  "sample_rate": 16000,
+  "workers": 4,
+  "seed": 42,
+  "split_fractions": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "require_all_sources": false,
+  "annotations": null,
+  "max_audio_seconds": 1800,
+  "ffmpeg_timeout_seconds": 300,
+  "sources": [
+    {
+      "enabled": true,
+      "version": "local-unspecified",
+      "channel": 0,
+      "name": "torgo_pranay",
+      "adapter": "torgo",
+      "corpus": "TORGO",
+      "root": "raw/torgo_pranay",
+      "language": "en",
+      "license": "TORGO: academic non-profit; retain original terms",
+      "priority": 1
+    },
+    {
+      "enabled": true,
+      "version": "local-unspecified",
+      "channel": 0,
+      "name": "torgo_pooja",
+      "adapter": "torgo",
+      "corpus": "TORGO",
+      "root": "raw/torgo_pooja",
+      "language": "en",
+      "license": "TORGO: academic non-profit; retain original terms",
+      "priority": 2
+    },
+    {
+      "enabled": true,
+      "version": "local-unspecified",
+      "channel": 0,
+      "name": "torgo_hungund",
+      "adapter": "torgo",
+      "corpus": "TORGO",
+      "root": "raw/torgo_hungund",
+      "language": "en",
+      "license": "TORGO: academic non-profit; retain original terms",
+      "priority": 3
+    },
+    {
+      "enabled": true,
+      "version": "local-unspecified",
+      "channel": 0,
+      "name": "s_diverse",
+      "adapter": "sdiverse",
+      "corpus": "S_DIVERSE",
+      "root": "raw/s_diverse",
+      "metadata": "data/s-diverse.tsv",
+      "language": "es",
+      "license": "Check source annotations and source video rights"
+    },
+    {
+      "enabled": true,
+      "version": "local-unspecified",
+      "channel": 0,
+      "name": "neurovoz",
+      "adapter": "neurovoz",
+      "corpus": "NEUROVOZ",
+      "root": "raw/neurovoz",
+      "language": "es",
+      "license": "Dataset terms/Zenodo CC BY-NC-ND 4.0; code license is separate"
+    },
+    {
+      "enabled": true,
+      "version": "local-unspecified",
+      "channel": 0,
+      "name": "sap",
+      "adapter": "sap",
+      "corpus": "SAP",
+      "root": "raw/sap",
+      "language": "en",
+      "license": "Institutional SAP data use agreement"
+    },
+    {
+      "enabled": true,
+      "version": "local-unspecified",
+      "channel": 0,
+      "name": "parkinson_tabular",
+      "adapter": "parkinson_tabular",
+      "corpus": "UCI_PARKINSONS",
+      "root": "raw/parkinson_tabular",
+      "license": "UCI CC BY 4.0 / verify source distribution"
+    }
+  ]
+}

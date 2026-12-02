@@ -1,0 +1,20 @@
+pipecat-ai[silero,whisper,openai,local]>=0.0.60
+ptts
+numpy
+sounddevice
+python-dotenv
+# pipecat-ai[mlx-whisper] (sólo para Macos)
+#portaudio19-dev (sólo para Linux)
+
+
+# 1. Instalar la librería nativa portaudio en Apple Silicon
+# brew install portaudio
+
+# 2. Reinstalar o apuntar las Command Line Tools si el SDK se desvinculó tras actualizar macOS
+# xcode-select --install 2>/dev/null || sudo xcode-select --reset
+
+# 3. Compilar pyaudio pasando el SDK de Apple y las rutas de Homebrew
+# SDKROOT=$(xcrun --show-sdk-path) \
+# CFLAGS="-I$(brew --prefix portaudio)/include" \
+# LDFLAGS="-L$(brew --prefix portaudio)/lib" \
+# pip install pyaudio

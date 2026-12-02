@@ -1,0 +1,29 @@
+{
+  "kind": "Small real TORGO download smoke test",
+  "downloaded_files": [
+    {
+      "source": "torgo_pranay",
+      "file": "F_Dys/wav_headMic_F01/wav_headMic_F01_0001.wav",
+      "sha256": "dcc2abc42ea0d08e8d7745d6b34b1f0e15f87d170606c216f1313726851461ae"
+    },
+    {
+      "source": "torgo_pranay",
+      "file": "F_Dys/wav_arrayMic_F01/wav_arrayMic_F01_0001.wav",
+      "sha256": "a55ef8c00a9a0c0f9cf815dd0b313bf9efc0851eed48357cd8335825bb2d05d0"
+    },
+    {
+      "source": "torgo_pooja",
+      "file": "Dysarthria and Non Dysarthria/Dataset/Female_dysarthria/F01/Session1/Wav/0001.wav",
+      "sha256": "dcc2abc42ea0d08e8d7745d6b34b1f0e15f87d170606c216f1313726851461ae"
+    },
+    {
+      "source": "torgo_hungund",
+      "file": "torgo_data/dysarthria_female/F01_Session1_0001.wav",
+      "sha256": "dcc2abc42ea0d08e8d7745d6b34b1f0e15f87d170606c216f1313726851461ae"
+    }
+  ],
+  "input_entries": 4,
+  "exact_duplicate_entries": 2,
+  "unique_normalized_audio": 2,
+  "note": "Original audio used temporarily; no patient recordings included in deliverable."
+}

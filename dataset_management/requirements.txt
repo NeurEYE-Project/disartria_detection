@@ -1,0 +1,3 @@
+# Solo para los comandos opcionales de descarga. La fusión local usa la biblioteca estándar.
+kaggle>=1.6.17,<3
+yt-dlp>=2025.1.15
